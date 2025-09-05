@@ -1,0 +1,14 @@
+{
+	"input": {
+		"code": "game:boilingwaterportion",
+		"type": "item",
+		"litres": 2
+	},
+	"output": {
+		"code": "game:powder-sulfur",
+		"type": "item",
+		"quantity": 1
+	},
+	"outputTexture": { "base": "game:block/stone/rock/sulfur1" },
+	"evaporationTime": 48
+}

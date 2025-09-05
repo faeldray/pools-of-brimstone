@@ -1,0 +1,11 @@
+{
+	"type": "content",
+	"modid": "poolsofbrimstone",
+	"name": "Pools of Brimstone",
+	"authors": ["Faeldray"],
+	"description": "A Fields of Salt addon that uses the evaporation pond to turn hot spring water into sulfur",
+	"version": "1.0.0",
+	"dependencies": {
+		"fieldsofsalt":"*"
+		}
+}

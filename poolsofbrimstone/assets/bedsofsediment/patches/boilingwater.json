@@ -1,0 +1,9 @@
+[
+	{
+		"op": "replace",
+		"path": "/attributes/waterTightContainerProps/whenFilled/stack/code",
+		"value": "boilingwaterportion",
+		"file": "game:blocktypes/liquid/boilingwater.json",
+		"side": "server"
+	}
+]
